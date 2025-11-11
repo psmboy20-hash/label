@@ -1,0 +1,5 @@
+{
+  "name": "Sample Label Manager",
+  "description": "A web application to load a CSV file of sample data, preview it on a Formtec LS-3102 label sheet (4x10), print the labels, and generate a return list CSV.",
+  "requestFramePermissions": []
+}
